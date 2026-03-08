@@ -1,0 +1,15 @@
+id = "teal"
+name = "Teal"
+description = "Teal support."
+version = "0.1.0"
+schema_version = 1
+authors = ["ZeroDegress <zerodegress@outlook.com>"]
+repository = "https://github.com/zerodegress/zed-teal"
+
+[language_servers.teal-language-server]
+name = "Teal Language Server"
+language = "Teal"
+
+[grammars.teal]
+repository = "https://github.com/euclidianAce/tree-sitter-teal"
+commit = "05d276e737055e6f77a21335b7573c9d3c091e2f"
